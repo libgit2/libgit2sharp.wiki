@@ -24,7 +24,8 @@ A lot of thought has gone into the current API design, please help keep things c
 4. If you do have to implement IDisposable, please use the [SafeHandle pattern][safe].
 5. LibGit2Sharp should **not** be a 1:1 mapping of the libgit2 C API. This means that there maybe features in libgit2 that are not supported or are only exposed in a constrained manner.  
 6. Sketch out the API design before implementing! Here is a good example of the initial API sketch done in a [gist]:
-```
+
+``` csharp
 using (var repo = new Repository("path\to\repo.git"))
 {
     // Object lookup
@@ -68,6 +69,7 @@ using (var repo = new Repository("path\to\repo.git"))
     var newTag3 = repo.Tags.CreateFrom(reference);
 }
 ```
+
 In many cases, if you are implementing brand new parts of the API it is a good idea to sketch out how the API would be used by a consumer, post it somewhere like gists and ask for some feedback before diving in and implementing.
 
 <script src="https://gist.github.com/890753.js?file=libgit2sharp.cs"></script>
