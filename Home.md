@@ -5,7 +5,7 @@ If you are interested in contributing to the development of this project we woul
 ## General Support and Questions
 If you've found a bug, want a new feature, or just have a question please use the [issue tracker][issue].
 
-[issue]: (https://github.com/libgit2/libgit2sharp/issues/new)
+[issue]: https://github.com/libgit2/libgit2sharp/issues/new
 
 ## Contributing
 1. Use autocrlf = true. You can do this by running this command in a shell: `$ git config --global core.autocrlf input`
