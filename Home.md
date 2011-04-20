@@ -74,6 +74,6 @@ In many cases, if you are implementing brand new parts of the API it is a good i
 
 <script src="https://gist.github.com/890753.js?file=libgit2sharp.cs"></script>
 
-[repo]: (https://github.com/libgit2/libgit2sharp/blob/master/LibGit2Sharp/Repository.cs)
-[safe]: (https://github.com/libgit2/libgit2sharp/blob/master/LibGit2Sharp/RepositorySafeHandle.cs)
-[gist]: (https://github.com/libgit2/libgit2sharp/issues/new)
+[repo]: https://github.com/libgit2/libgit2sharp/blob/master/LibGit2Sharp/Repository.cs
+[safe]: https://github.com/libgit2/libgit2sharp/blob/master/LibGit2Sharp/RepositorySafeHandle.cs
+[gist]: https://github.com/libgit2/libgit2sharp/issues/new
