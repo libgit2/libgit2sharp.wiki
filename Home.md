@@ -8,7 +8,7 @@ If you've found a bug, want a new feature, or just have a question please use th
 [issue]: https://github.com/libgit2/libgit2sharp/issues/new
 
 ## Contributing
-1. Configure your repo to convert line endings on commit so they are always LF in the repo. This requires to change the value of the `core.autocrlf` configuration entry.
+1. Configure your repo to convert line endings on commit so they are always LF in the repo. This requires to change the value of the `core.autocrlf` configuration entry. More information about this can been found on this [help.github](http://help.github.com/dealing-with-lineendings/) page.
  - On Windows:
 ```
 $ git config --global core.autocrlf true
@@ -17,28 +17,23 @@ $ git config --global core.autocrlf true
 ```
 $ git config --global core.autocrlf input
 ```
-
-More information about this can been found on this [help.github] page.  
-
-[help.github]: http://help.github.com/dealing-with-lineendings/
-
-2. Fork the project on github and create a topic branch that is named for the feature you are implementing or the bug you are fixing.
-3. Write tests, and following the style of the existing tests.
-4. Implement your feature or fix your bug. Please following existing coding styles and do not introduce new ones.
-5. Make atomic, focused commits with good commit messages.
-6. Send a Pull Request.
+1. Fork the project on github and create a topic branch that is named for the feature you are implementing or the bug you are fixing.
+1. Write tests, and following the style of the existing tests.
+1. Implement your feature or fix your bug. Please following existing coding styles and do not introduce new ones.
+1. Make atomic, focused commits with good commit messages.
+1. Send a Pull Request.
 
 ## High Level Design Goals for the API
 A lot of thought has gone into the current API design, please help keep things consistent. The following is a list of general guidelines for implementing new features in the API.
 
 1. The API should be intuitive, discoverable, and consistent.
-2. The [Repository][repo] is intended to be the primary interface and root aggregate object for accessing all functionality. It is the only object that implements IDisposable.
-3. GitObjects like Tree, Tag, Blob, Commit should **not** implement IDisposable. The consumer should not have to worry about disposing these objects when they are return from methods like repository.Lookup<T>(sha).
-4. If you do have to implement IDisposable, please use the [SafeHandle pattern][safe].
-5. LibGit2Sharp should **not** be a 1:1 mapping of the libgit2 C API. This means that there maybe features in libgit2 that are not supported or are only exposed in a constrained manner.  
-6. Sketch out the API design before implementing! Here is a good example of the initial API sketch done in a [gist]:
+1. The [Repository][repo] is intended to be the primary interface and root aggregate object for accessing all functionality. It is the only object that implements IDisposable.
+1. GitObjects like Tree, Tag, Blob, Commit should **not** implement IDisposable. The consumer should not have to worry about disposing these objects when they are return from methods like repository.Lookup<T>(sha).
+1. If you do have to implement IDisposable, please use the [SafeHandle pattern][safe].
+1. LibGit2Sharp should **not** be a 1:1 mapping of the libgit2 C API. This means that there maybe features in libgit2 that are not supported or are only exposed in a constrained manner.  
+1. Sketch out the API design before implementing! Here is a good example of the initial API sketch done in a [gist]:
 
-``` csharp
+```csharp
 using (var repo = new Repository("path\to\repo.git"))
 {
     // Object lookup
@@ -85,8 +80,6 @@ using (var repo = new Repository("path\to\repo.git"))
 
 In many cases, if you are implementing brand new parts of the API it is a good idea to sketch out how the API would be used by a consumer, post it somewhere like gists and ask for some feedback before diving in and implementing.
 
-<script src="https://gist.github.com/890753.js?file=libgit2sharp.cs"></script>
-
 [repo]: https://github.com/libgit2/libgit2sharp/blob/master/LibGit2Sharp/Repository.cs
 [safe]: https://github.com/libgit2/libgit2sharp/blob/master/LibGit2Sharp/RepositorySafeHandle.cs
-[gist]: https://github.com/libgit2/libgit2sharp/issues/new
+[gist]: https://gist.github.com/890753
