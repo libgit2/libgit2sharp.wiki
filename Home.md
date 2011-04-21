@@ -8,7 +8,20 @@ If you've found a bug, want a new feature, or just have a question please use th
 [issue]: https://github.com/libgit2/libgit2sharp/issues/new
 
 ## Contributing
-1. Use autocrlf = true. You can do this by running this command in a shell: `$ git config --global core.autocrlf input`
+1. Configure your repo to convert line endings on commit so they are always LF in the repo. This requires to change the value of the `core.autocrlf` configuration entry.
+ - On Windows:
+```
+$ git config --global core.autocrlf true
+```
+ - On Linux:
+```
+$ git config --global core.autocrlf input
+```
+
+More information about this can been found on this [help.github] page.  
+
+[help.github]: http://help.github.com/dealing-with-lineendings/
+
 2. Fork the project on github and create a topic branch that is named for the feature you are implementing or the bug you are fixing.
 3. Write tests, and following the style of the existing tests.
 4. Implement your feature or fix your bug. Please following existing coding styles and do not introduce new ones.
