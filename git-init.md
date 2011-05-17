@@ -1,8 +1,6 @@
 # git-init
 
-## Create a new repository from a rooted path
-
-### Standard ".git" repository
+## Create a new standard ".git" repository from a rooted path
 
 **Plain Git**
 ```
@@ -17,7 +15,7 @@ string rootedPath = Repository.Init("D:\temp\rooted\path");
 Console.WriteLine(rootedPath);    // "D:\temp\rooted\path\.git\\"
 ```
 
-### Bare repository
+## Create a new bare repository from a rooted path
 
 **Plain Git**
 ```
