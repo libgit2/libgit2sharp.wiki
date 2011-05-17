@@ -27,7 +27,7 @@ _Note:_ The list of the git commands and their descriptions has been scrapped fr
  - **git-grep** _(Print lines matching a pattern.)_
  - **git-gui** _(A portable graphical interface to Git.)_
  - **[[git-init]]** _(Create an empty git repository or reinitialize an existing one.)_
- - **git-log** _(Show commit logs.)_
+ - **[[git-log]]** _(Show commit logs.)_
  - **git-merge** _(Join two or more development histories together.)_
  - **git-mv** _(Move or rename a file, a directory, or a symlink.)_
  - **git-notes** _(Add or inspect object notes.)_
