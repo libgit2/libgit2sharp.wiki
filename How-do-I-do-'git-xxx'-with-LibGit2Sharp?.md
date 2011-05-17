@@ -1,6 +1,8 @@
-# High-level commands (porcelain)
+# How do I do 'git xxx' with LibGit2Sharp?
 
-## Main porcelain commands
+## High-level commands (porcelain)
+
+### Main porcelain commands
  - **git-add** _(Add file contents to the index.)_
  - **git-am**  _(Apply a series of patches from a mailbox.)_
  - **git-archive**  _(Create an archive of files from a named tree.)_
@@ -39,8 +41,8 @@
  - git-tag (Create, list, delete or verify a tag object signed with GPG.)
  - gitk (The git repository browser.)
 
-## Ancillary Commands
-### Manipulators:
+### Ancillary Commands
+#### Manipulators:
 
 git-config
 Get and set repository or global options.
@@ -161,7 +163,7 @@ Send a collection of patches as emails.
 git-svn
 Bidirectional operation between a Subversion repository and git.
 
-# Low-level commands (plumbing)
+## Low-level commands (plumbing)
 
 Although git includes its own porcelain layer, its low-level commands are sufficient to support development of alternative porcelains. Developers of such porcelains might start by reading about git-update-index and git-read-tree.
 
@@ -169,7 +171,7 @@ The interface (input, output, set of options and the semantics) to these low-lev
 
 The following description divides the low-level commands into commands that manipulate objects (in the repository, index, and working tree), commands that interrogate and compare objects, and commands that move objects and references between repositories.
 
-## Manipulation commands
+### Manipulation commands
 git-apply
 Apply a patch to files and/or to the index.
 
@@ -221,7 +223,7 @@ Update the object name stored in a ref safely.
 git-write-tree
 Create a tree object from the current index.
 
-## Interrogation commands
+### Interrogation commands
 git-cat-file
 Provide content or type and size information for repository objects.
 
@@ -278,7 +280,7 @@ Validate packed git archive files.
 
 In general, the interrogate commands do not touch the files in the working tree.
 
-## Synching repositories
+### Synching repositories
 git-daemon
 A really simple server for git repositories.
 
@@ -317,7 +319,7 @@ Send archive back to git-archive.
 git-upload-pack
 Send objects packed back to git-fetch-pack.
 
-## Internal helper commands
+### Internal helper commands
 These are internal helper commands used by other commands; end users typically do not use them directly.
 
 git-check-attr
