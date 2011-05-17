@@ -1,6 +1,6 @@
 # What's the equivalent to 'git xxx'?
 
-This page lists the standard git commands and links to code samples describing how to leverage LibGit2Sharp in order to replicate their behavior.
+This page lists the standard git commands and, when available, links to code samples describing how to leverage LibGit2Sharp in order to replicate their behavior.
 
 _Note:_ The list of the git commands and their descriptions has been scrapped from the official [git man page](http://www.kernel.org/pub/software/scm/git/docs/git.html).
 
