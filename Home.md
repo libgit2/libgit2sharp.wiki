@@ -7,6 +7,18 @@ If you've found a bug, want a new feature, or just have a question please use th
 
 [issue]: https://github.com/libgit2/libgit2sharp/issues/new
 
+## Documentation
+Let's put it simply: we currently lack proper documentation. 
+Any help on this subject would be greatly appreciated ;-)
+
+### General usage
+ - [What's the equivalent to 'git xxx'?](https://github.com/libgit2/libgit2sharp/wiki/What's-the-equivalent-to-'git-xxx'%3F)
+ - You may find also some help in understanding how to use LibGit2Sharp by browsing the [tests](https://github.com/libgit2/libgit2sharp/tree/master/LibGit2Sharp.Tests).
+
+### API documentation
+We rely on [Xml documentation comments][xmldoc] to describe types and methods.
+This [post][xmldocpractices] shares some nice practices about it.
+
 ## Contributing
 1. Configure your repo to convert line endings on commit so they are always LF in the repo. This requires to change the value of the `core.autocrlf` configuration entry. More information about this can been found on this [help.github](http://help.github.com/dealing-with-lineendings/) page.
  - On Windows:
@@ -84,3 +96,5 @@ In many cases, if you are implementing brand new parts of the API it is a good i
 [repo]: https://github.com/libgit2/libgit2sharp/blob/master/LibGit2Sharp/Repository.cs
 [safe]: https://github.com/libgit2/libgit2sharp/blob/master/LibGit2Sharp/Core/RepositorySafeHandle.cs
 [gist]: https://gist.github.com/890753
+[xmldoc]: http://msdn.microsoft.com/en-us/library/b2s063f7.aspx
+[xmldocpractices]: http://madskristensen.net/post.aspx?id=2887fd12-bb4e-4ab8-b55c-908ab8e29bee
