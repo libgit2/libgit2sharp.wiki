@@ -82,5 +82,5 @@ using (var repo = new Repository("path\to\repo.git"))
 In many cases, if you are implementing brand new parts of the API it is a good idea to sketch out how the API would be used by a consumer, post it somewhere like gists and ask for some feedback before diving in and implementing.
 
 [repo]: https://github.com/libgit2/libgit2sharp/blob/master/LibGit2Sharp/Repository.cs
-[safe]: https://github.com/libgit2/libgit2sharp/blob/master/LibGit2Sharp/RepositorySafeHandle.cs
+[safe]: https://github.com/libgit2/libgit2sharp/blob/master/LibGit2Sharp/Core/RepositorySafeHandle.cs
 [gist]: https://gist.github.com/890753
