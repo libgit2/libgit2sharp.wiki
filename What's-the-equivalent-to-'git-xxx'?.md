@@ -44,7 +44,7 @@ _Note:_ The list of the git commands and their descriptions has been scrapped fr
  - **git-stash** _(Stash the changes in a dirty working directory away.)_
  - **git-status** _(Show the working tree status.)_
  - **git-submodule** _(Initialize, update or inspect submodules.)_
- - **git-tag** _(Create, list, delete or verify a tag object signed with GPG.)_
+ - **[[git-tag]]** _(Create, list, delete or verify a tag object signed with GPG.)_
  - **gitk** _(The git repository browser.)_
 
 ### Ancillary Commands
