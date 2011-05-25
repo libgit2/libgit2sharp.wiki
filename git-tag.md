@@ -56,7 +56,8 @@ using (var repo = new Repository("path/to/your/repo"))
 }
 ```
 ### Annotated tag pointing at a specific target
-
+To be done
 ## Overwriting an existing tag
-
+To be done
 ## Deleting a tag
+To be done
