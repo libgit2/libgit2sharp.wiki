@@ -42,7 +42,19 @@ using (var repo = new Repository("path/to/your/repo"))
 }
 ```
 ### Lightweight tag pointing at a specific target
-
+#### Git
+```
+$ git tag a-better-tag-name refs/heads/cool-branch
+$ git tag the-best-tag-name 5df3e2b3ca5ebe8123927a81d682993ad597a584
+```
+#### LibGit2Sharp
+```csharp
+using (var repo = new Repository("path/to/your/repo"))
+{
+    Tag t = repo.ApplyTag("a-better-tag-name", "refs/heads/cool-branch");
+    Tag t2 = repo.ApplyTag("the-best-tag-name", "5df3e2b3ca5ebe8123927a81d682993ad597a584");
+}
+```
 ### Annotated tag pointing at a specific target
 
 ## Overwriting an existing tag
