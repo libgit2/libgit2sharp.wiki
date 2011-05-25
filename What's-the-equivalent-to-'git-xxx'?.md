@@ -13,7 +13,7 @@ _Note:_ The list of the git commands and their descriptions has been scrapped fr
  - **git-am**  _(Apply a series of patches from a mailbox.)_
  - **git-archive**  _(Create an archive of files from a named tree.)_
  - **git-bisect** _(Find by binary search the change that introduced a bug.)_
- - **git-branch** _(List, create, or delete branches.)_
+ - **[[git-branch]]** _(List, create, or delete branches.)_
  - **git-bundle** _(Move objects and refs by archive.)_
  - **git-checkout** _(Checkout a branch or paths to the working tree.)_
  - **git-cherry-pick** _(Apply the changes introduced by some existing commits.)_
