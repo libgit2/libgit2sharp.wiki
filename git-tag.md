@@ -15,7 +15,7 @@ using (var repo = new Repository("path/to/your/repo"))
     }
 }
 ```
-## Displaying the tag message of the commit message if the tag is not annotated
+## Displaying the tag message, or the commit message if the tag is not annotated
 #### Git
 ```
 $ git tag -n -l myTag
@@ -30,7 +30,17 @@ using (var repo = new Repository("path/to/your/repo"))
 ```
 ## Creating tags
 ### Lightweight tag pointing at the current HEAD
-
+#### Git
+```
+$ git tag a-nice-tag-name
+```
+#### LibGit2Sharp
+```csharp
+using (var repo = new Repository("path/to/your/repo"))
+{
+    Tag t = repo.ApplyTag("a-nice-tag-name");
+}
+```
 ### Lightweight tag pointing at a specific target
 
 ### Annotated tag pointing at a specific target
