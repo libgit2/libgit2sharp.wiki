@@ -25,7 +25,7 @@ $ git log --topo-order --reverse
 ```csharp
 using (var repo = new Repository("path/to/your/repo"))
 {
-    var filter = new Filter { SortBy = GitSortOptions.Topologicial | GitSortOptions.Reverse };
+    var filter = new Filter { SortBy = GitSortOptions.Topological | GitSortOptions.Reverse };
 
     foreach (var commit in repo.Commits.QueryBy(filter))
     {
