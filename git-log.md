@@ -10,9 +10,9 @@ $ git log -15
 ```csharp
 using (var repo = new Repository("path/to/your/repo"))
 {
-    foreach (var commit in repo.Commits.Take(15))
+    foreach (Commit c in repo.Commits.Take(15))
     {
-        Console.WriteLine(commit.Id);   // Of course the output can be prettified ;-)
+        Console.WriteLine(c.Id);   // Of course the output can be prettified ;-)
     }
 }
 ```
@@ -27,9 +27,9 @@ using (var repo = new Repository("path/to/your/repo"))
 {
     var filter = new Filter { SortBy = GitSortOptions.Topological | GitSortOptions.Reverse };
 
-    foreach (var commit in repo.Commits.QueryBy(filter))
+    foreach (Commit c in repo.Commits.QueryBy(filter))
     {
-        Console.WriteLine(commit.Id);   // Of course the output can be prettified ;-)
+        Console.WriteLine(c.Id);   // Of course the output can be prettified ;-)
     }
 }
 ```
@@ -44,9 +44,9 @@ using (var repo = new Repository("path/to/your/repo"))
 {
     var filter = new Filter { Since = repo.Branches["master"], Until = repo.Branches["development"] };
 
-    foreach (var commit in repo.Commits.QueryBy(filter))
+    foreach (Commit c in repo.Commits.QueryBy(filter))
     {
-        Console.WriteLine(commit.Id);   // Of course the output can be prettified ;-)
+        Console.WriteLine(c.Id);   // Of course the output can be prettified ;-)
     }
 }
 ```
