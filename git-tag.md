@@ -15,6 +15,19 @@ using (var repo = new Repository("path/to/your/repo"))
     }
 }
 ```
+## Displaying the tag message of the commit message if the tag is not annotated
+#### Git
+```
+$ git tag -n -l myTag
+```
+#### LibGit2Sharp
+```csharp
+using (var repo = new Repository("path/to/your/repo"))
+{
+    Tag t = repo.Tags["your-tag-name"];
+    Console.WriteLine(t.IsAnnotated ? t.Annotation.Message : ((Commit) t.Target).MessageShort);
+}
+```
 ## Creating tags
 ### Lightweight tag pointing at the current HEAD
 
