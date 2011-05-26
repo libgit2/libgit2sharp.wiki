@@ -18,7 +18,8 @@ using (var repo = new Repository("path/to/your/repo"))
                    
         if (c.Parents.Count() > 1)
         {
-            Console.WriteLine("Merge: {0}", string.Join(" ", c.Parents.Select(p => p.Id.Sha.Substring(0, 7))));
+            Console.WriteLine("Merge: {0}", 
+                string.Join(" ", c.Parents.Select(p => p.Id.Sha.Substring(0, 7)).ToArray()));
         }
 
         Console.WriteLine(string.Format("Author: {0} <{1}>", c.Author.Name, c.Author.Email));
