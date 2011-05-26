@@ -10,6 +10,8 @@ $ git log -15
 ```csharp
 using (var repo = new Repository("path/to/your/repo"))
 {
+    var RFC2822Format = "ddd dd MMM HH:mm:ss yyyy K";
+
     foreach (Commit c in repo.Commits.Take(15))
     {
         Console.WriteLine(string.Format("commit {0}", c.Id));
