@@ -1,7 +1,7 @@
 # git-log
 
 ## Show HEAD commit logs
-### Limits the number of commits to show
+### Limiting the number of commits to show
 #### Git
 ```
 $ git log -15
@@ -16,7 +16,7 @@ using (var repo = new Repository("path/to/your/repo"))
     }
 }
 ```
-### Change the commit ordering
+### Changing the order of the commits
 #### Git
 ```
 $ git log --topo-order --reverse
