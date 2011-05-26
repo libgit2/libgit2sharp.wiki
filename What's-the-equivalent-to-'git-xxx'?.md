@@ -40,7 +40,7 @@ _Note:_ The list of the git commands and their descriptions has been scrapped fr
  - **git-revert** _(Revert some existing commits.)_
  - **git-rm** _(Remove files from the working tree and from the index.)_
  - **git-shortlog** _(Summarize git log output.)_
- - **git-show** _(Show various types of objects.)_
+ - **[[git-show]]** _(Show various types of objects.)_
  - **git-stash** _(Stash the changes in a dirty working directory away.)_
  - **git-status** _(Show the working tree status.)_
  - **git-submodule** _(Initialize, update or inspect submodules.)_
@@ -137,7 +137,7 @@ The following description divides the low-level commands into commands that mani
  - **git-pack-redundant** _(Find redundant pack files.)_
  - **git-rev-list** _(Lists commit objects in reverse chronological order.)_
  - **git-show-index** _(Show packed archive index.)_
- - **git-show-ref** _(List references in a local repository.)_
+ - **[[git-show-ref]]** _(List references in a local repository.)_
  - **git-tar-tree** _((deprecated) Create a tar archive of the files in the named tree object.)_
  - **git-unpack-file** _(Creates a temporary file with a blob’s contents.)_
  - **git-var** _(Show a git logical variable.)_
