@@ -20,7 +20,7 @@ We rely on [Xml documentation comments][xmldoc] to describe types and methods.
 This [post][xmldocpractices] shares some nice practices about it.
 
 ## Contributing
-1. Configure your repo to convert line endings on commit so they are always LF in the repo. This requires to change the value of the `core.autocrlf` configuration entry. More information about this can been found on this [help.github](http://help.github.com/dealing-with-lineendings/) page.
+1. Configure your repo to convert line endings on commit so they are always LF (LineFeeds) in the repo. This requires changing the value of the `core.autocrlf` configuration entry. More information about this can been found on this [help.github](http://help.github.com/dealing-with-lineendings/) page.
  - On Windows:
 ```
 $ git config --global core.autocrlf true
@@ -41,7 +41,7 @@ A lot of thought has gone into the current API design, please help keep things c
 
 1. The API should be intuitive, discoverable, and consistent.
 1. The [Repository][repo] is intended to be the primary interface and root aggregate object for accessing all functionality. It is the only object that implements IDisposable.
-1. GitObjects like Tree, Tag, Blob, Commit should **not** implement IDisposable. The consumer should not have to worry about disposing these objects when they are return from methods like repository.Lookup<T>(sha).
+1. GitObjects like Tree, Tag, Blob, Commit should **not** implement IDisposable. The consumer should not have to worry about disposing these objects when they are returned from methods like repository.Lookup<T>(sha).
 1. If you do have to implement IDisposable, please use the [SafeHandle pattern][safe].
 1. LibGit2Sharp should **not** be a 1:1 mapping of the libgit2 C API. This means that there maybe features in libgit2 that are not supported or are only exposed in a constrained manner.  
 1. Sketch out the API design before implementing! Here is a good example of the initial API sketch done in a [gist]:
