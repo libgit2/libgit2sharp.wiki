@@ -16,3 +16,15 @@ using (var repo = new Repository("path/to/your/repo"))
     }
 }
 ```
+
+## Creating a branch
+To be done
+## Renaming/moving a branch
+### The new branch doesn't conflict
+To be done
+### Overwriting an existing branch
+To be done
+## Resetting a branch to another startpoint
+To be done
+## Deleting a branch irrespective of its merged status
+To be done
