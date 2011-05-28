@@ -15,7 +15,7 @@ _Note:_ The list of the git commands and their descriptions has been scrapped fr
  - **git-bisect** _(Find by binary search the change that introduced a bug.)_
  - **[[git-branch]]** _(List, create, or delete branches.)_
  - **git-bundle** _(Move objects and refs by archive.)_
- - **git-checkout** _(Checkout a branch or paths to the working tree.)_
+ - **[[git-checkout]]** _(Checkout a branch or paths to the working tree.)_
  - **git-cherry-pick** _(Apply the changes introduced by some existing commits.)_
  - **git-citool** _(Graphical alternative to git-commit.)_
  - **git-clean** _(Remove untracked files from the working tree.)_
