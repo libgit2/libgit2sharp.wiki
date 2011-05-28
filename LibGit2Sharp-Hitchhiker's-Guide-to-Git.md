@@ -1,4 +1,4 @@
-# What's the equivalent to 'git xxx'?
+# LibGit2Sharp Hitchhiker's Guide to Git
 
 This page lists the standard git commands and, when available, links to code samples describing how to leverage LibGit2Sharp in order to replicate their behavior.
 
