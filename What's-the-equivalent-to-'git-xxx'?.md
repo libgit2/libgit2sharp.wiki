@@ -1,0 +1,1 @@
+Please see [[https://github.com/libgit2/libgit2sharp/wiki/LibGit2Sharp-Hitchhiker's-Guide-to-Git]]
