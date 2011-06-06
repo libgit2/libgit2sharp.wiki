@@ -128,10 +128,10 @@ The following description divides the low-level commands into commands that mani
  - **git-diff-files** _(Compares files in the working tree and the index.)_
  - **git-diff-index** _(Compares content and mode of blobs between the index and repository.)_
  - **git-diff-tree** _(Compares the content and mode of blobs found via two tree objects.)_
- - **git-for-each-ref** _(Output information on each ref.)_
- - **git-ls-files** _(Show information about files in the index and the working tree.)_
+ - **[[git-for-each-ref]]** _(Output information on each ref.)_
+ - **[[git-ls-files]]** _(Show information about files in the index and the working tree.)_
  - **git-ls-remote** _(List references in a remote repository.)_
- - **git-ls-tree** _(List the contents of a tree object.)_
+ - **[[git-ls-tree]]** _(List the contents of a tree object.)_
  - **git-merge-base** _(Find as good common ancestors as possible for a merge.)_
  - **git-name-rev** _(Find symbolic names for given revs.)_
  - **git-pack-redundant** _(Find redundant pack files.)_
