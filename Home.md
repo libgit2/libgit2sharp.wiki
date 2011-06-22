@@ -5,7 +5,7 @@ If you are interested in contributing to the development of this project we woul
 ## General Support and Questions
 If you've found a bug, want a new feature, or just have a question please use the [issue tracker][issue].
 
-[issue]: https://github.com/libgit2/lmibgit2sharp/issues/new
+[issue]: https://github.com/libgit2/libgit2sharp/issues/new
 
 ## Documentation
 Let's put it simply: we currently lack proper documentation. 
