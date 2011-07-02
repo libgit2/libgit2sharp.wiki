@@ -9,7 +9,7 @@ _Note:_ The list of the git commands and their descriptions has been scrapped fr
 ## High-level commands (porcelain)
 
 ### Main porcelain commands
- - **git-add** _(Add file contents to the index.)_
+ - **[[git-add]]** _(Add file contents to the index.)_
  - **git-am**  _(Apply a series of patches from a mailbox.)_
  - **git-archive**  _(Create an archive of files from a named tree.)_
  - **git-bisect** _(Find by binary search the change that introduced a bug.)_
@@ -31,7 +31,7 @@ _Note:_ The list of the git commands and their descriptions has been scrapped fr
  - **[[git-init]]** _(Create an empty git repository or reinitialize an existing one.)_
  - **[[git-log]]** _(Show commit logs.)_
  - **git-merge** _(Join two or more development histories together.)_
- - **git-mv** _(Move or rename a file, a directory, or a symlink.)_
+ - **[[git-mv]]** _(Move or rename a file, a directory, or a symlink.)_
  - **git-notes** _(Add or inspect object notes.)_
  - **git-pull** _(Fetch from and merge with another repository or a local branch.)_
  - **git-push** _(Update remote refs along with associated objects.)_
