@@ -20,7 +20,7 @@ _Note:_ The list of the git commands and their descriptions has been scrapped fr
  - **git-citool** _(Graphical alternative to git-commit.)_
  - **git-clean** _(Remove untracked files from the working tree.)_
  - **git-clone** _(Clone a repository into a new directory.)_
- - **git-commit** _(Record changes to the repository.)_
+ - **[[git-commit]]** _(Record changes to the repository.)_
  - **git-describe** _(Show the most recent tag that is reachable from a commit.)_
  - **git-diff** _(Show changes between commits, commit and working tree, etc.)_
  - **git-fetch** _(Download objects and refs from another repository.)_
