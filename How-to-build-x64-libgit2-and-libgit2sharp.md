@@ -1,4 +1,3 @@
-
 # How to build x64 libgit2 and libgit2sharp
 almost as same as https://github.com/libgit2/libgit2/blob/master/README.md
 
@@ -8,6 +7,7 @@ almost as same as https://github.com/libgit2/libgit2/blob/master/README.md
 * git version 1.7.5.1 (cygwin 1.7.9)
 
 ## step 1 get source code
+
 ~~~
 > git clone git://github.com/libgit2/libgit2.git
 ~~~~
@@ -15,6 +15,7 @@ almost as same as https://github.com/libgit2/libgit2/blob/master/README.md
 ## step2 modify CMakeLists.txt
 start Microsoft Visual Studio 2010 x64 tools. console 
 set up cmake path like
+
 ~~~
 > set PATH=c:\usr\local\cmake2.8\bin;%PATH%
 ~~~
@@ -40,6 +41,7 @@ index 26f00c7..9a1dc18 100644
 ~~~
 
 ## step 4 generate VS project
+
 ~~~
 > cd libgit2
 > mkdir buildx64
@@ -55,6 +57,7 @@ index 26f00c7..9a1dc18 100644
 ~~~
 
 ## step 5 build 
+
 ~~~
 > cmake --build . --config Release --target install
 ~~~
