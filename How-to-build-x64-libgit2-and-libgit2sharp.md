@@ -40,7 +40,7 @@ index 26f00c7..9a1dc18 100644
         SET(CMAKE_C_FLAGS_RELEASE "/MT /O2")
 ~~~
 
-## Step 4: Generate Visual Studio Project
+## Step 4: Generate the Visual Studio Project
 
 ~~~
 > cd libgit2
