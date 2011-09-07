@@ -6,13 +6,13 @@ Also see: https://github.com/libgit2/libgit2/blob/master/README.md
 * cmake 2.8.5 (shoud be include in PATH)
 * git version 1.7.5.1 (cygwin 1.7.9)
 
-## Step 1 get the source code
+## Step 1: Get the Source Code
 
 ~~~
 > git clone git://github.com/libgit2/libgit2.git
 ~~~~
 
-## Step2 modify CMakeLists.txt
+## Step 2: Modify CMakeLists.txt
 Start the Visual Studio 2010 x64 Win64 Command Prompt.
 Set the cmake path:
 
@@ -20,7 +20,7 @@ Set the cmake path:
 > set PATH=c:\usr\local\cmake2.8\bin;%PATH%
 ~~~
 
-## Step 3 modify CMakeLists.txt
+## Step 3: Modify CMakeLists.txt
 I will describe later[1](#note1)
 
 ~~~
@@ -40,7 +40,7 @@ index 26f00c7..9a1dc18 100644
         SET(CMAKE_C_FLAGS_RELEASE "/MT /O2")
 ~~~
 
-## Step 4 generate VS project
+## Step 4: Generate Visual Studio Project
 
 ~~~
 > cd libgit2
@@ -56,14 +56,14 @@ index 26f00c7..9a1dc18 100644
 -- Build files have been written to: C:/home/takekazu/src/libgit2/buildx64
 ~~~
 
-## Step 5 build 
+## Step 5: Build 
 
 ~~~
 > cmake --build . --config Release --target install
 ~~~
 You will get C4244, C4267 and C4306 build warnings, just ignore for now.
 
-## Step 6 build LibGit2Sharp
+## Step 6: Build LibGit2Sharp
 Change project target from x86 to AnyCPU
 
 ~~~
@@ -98,7 +98,7 @@ index e38804e..060bd99 100644
    <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
 ~~~
 
-## Step 7 run LibGit2Sharp.Test
+## Step 7: Run LibGit2Sharp.Test
 Results total 220, errors 0, failures 0, ignored 8, 
 
 
