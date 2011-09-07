@@ -1,26 +1,26 @@
 # How to build x64 libgit2 and libgit2sharp
-almost as same as https://github.com/libgit2/libgit2/blob/master/README.md
+Also see: https://github.com/libgit2/libgit2/blob/master/README.md
 
-## I use following enviroment
+## I used the following environment:
 * Visual Studio 2010 SP1 with VC++
 * cmake 2.8.5 (shoud be include in PATH)
 * git version 1.7.5.1 (cygwin 1.7.9)
 
-## step 1 get source code
+## Step 1 get the source code
 
 ~~~
 > git clone git://github.com/libgit2/libgit2.git
 ~~~~
 
-## step2 modify CMakeLists.txt
-start Microsoft Visual Studio 2010 x64 tools. console 
-set up cmake path like
+## Step2 modify CMakeLists.txt
+Start the Visual Studio 2010 x64 Win64 Command Prompt.
+Set the cmake path:
 
 ~~~
 > set PATH=c:\usr\local\cmake2.8\bin;%PATH%
 ~~~
 
-## step 3 modify CMakeLists.txt
+## Step 3 modify CMakeLists.txt
 I will describe later[1](#note1)
 
 ~~~
@@ -40,7 +40,7 @@ index 26f00c7..9a1dc18 100644
         SET(CMAKE_C_FLAGS_RELEASE "/MT /O2")
 ~~~
 
-## step 4 generate VS project
+## Step 4 generate VS project
 
 ~~~
 > cd libgit2
@@ -56,15 +56,15 @@ index 26f00c7..9a1dc18 100644
 -- Build files have been written to: C:/home/takekazu/src/libgit2/buildx64
 ~~~
 
-## step 5 build 
+## Step 5 build 
 
 ~~~
 > cmake --build . --config Release --target install
 ~~~
-then I get C4244, C4267 and C4306, just ignore now.
+You will get C4244, C4267 and C4306 build warnings, just ignore for now.
 
-## step 6 build LibGit2Sharp
-modify project target x86 to AnyCPU
+## Step 6 build LibGit2Sharp
+Change project target from x86 to AnyCPU
 
 ~~~
 $ git diff  LibGit2Sharp.Tests/LibGit2Sharp.Tests.csproj
@@ -98,12 +98,12 @@ index e38804e..060bd99 100644
    <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
 ~~~
 
-## step 7 run LibGit2Sharp.Test
-results total 220, errors 0, failures 0, ignored8, 
+## Step 7 run LibGit2Sharp.Test
+Results total 220, errors 0, failures 0, ignored 8, 
 
 
-## libgit2 VS2010 x64 build has lots of warring 
+## libgit2 VS2010 x64 build has lots of warnings 
 It has many errors because libgit2 is not LLP64 clean.
-In linux 64 bit cpu use LP64 model. LP64 and LLP64 is a little different.
+When using 64 bit linux use LP64 model. LP64 and LLP64 is a little different.
 In this time I just change /WX compiler option /WX-
-see http://en.wikipedia.org/wiki/64-bit
+See: http://en.wikipedia.org/wiki/64-bit
