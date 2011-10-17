@@ -38,11 +38,11 @@ _Note:_ The list of the git commands and their descriptions has been scrapped fr
  - **git-rebase** _(Forward-port local commits to the updated upstream head.)_
  - **git-reset** _(Reset current HEAD to the specified state.)_
  - **git-revert** _(Revert some existing commits.)_
- - **git-rm** _(Remove files from the working tree and from the index.)_
+ - **[[git-rm]]** _(Remove files from the working tree and from the index.)_
  - **git-shortlog** _(Summarize git log output.)_
  - **[[git-show]]** _(Show various types of objects.)_
  - **git-stash** _(Stash the changes in a dirty working directory away.)_
- - **git-status** _(Show the working tree status.)_
+ - **[[git-status]]** _(Show the working tree status.)_
  - **git-submodule** _(Initialize, update or inspect submodules.)_
  - **[[git-tag]]** _(Create, list, delete or verify a tag object signed with GPG.)_
  - **gitk** _(The git repository browser.)_
@@ -50,7 +50,7 @@ _Note:_ The list of the git commands and their descriptions has been scrapped fr
 ### Ancillary Commands
  1.Manipulators
 
- - **git-config** _(Get and set repository or global options.)_
+ - **[[git-config]]** _(Get and set repository or global options.)_
  - **git-fast-export** _(Git data exporter.)_
  - **git-fast-import** _(Backend for fast Git data importers.)_
  - **git-filter-branch** _(Rewrite branches.)_
