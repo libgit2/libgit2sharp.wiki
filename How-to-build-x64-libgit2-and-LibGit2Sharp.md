@@ -66,7 +66,7 @@ index 7655e0b..e2cf729 100644
 ```
 > cmake --build .
 ```
-Warnings C4244, C4267 and C4306 warnings will be raised... and ignored thanks to the patching/hacking of the CMakeLists.txt.
+Warnings C4244 and C4267 will be raised... and ignored thanks to the patching/hacking of the CMakeLists.txt.
 
 ## Step 6: Build LibGit2Sharp
 Change project target from x86 to AnyCPU
