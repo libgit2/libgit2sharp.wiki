@@ -31,18 +31,18 @@ An [issue](https://github.com/libgit2/libgit2/issues/402) has been raised in ord
 ```
 $ git diff CMakeLists.txt
 diff --git a/CMakeLists.txt b/CMakeLists.txt
-index 26f00c7..9a1dc18 100644
+index 7655e0b..e2cf729 100644
 --- a/CMakeLists.txt
 +++ b/CMakeLists.txt
-@@ -48,7 +48,7 @@ OPTION (THREADSAFE "Build libgit2 as threadsafe" OFF)
+@@ -55,7 +55,7 @@ IF (MSVC)
+        # Not using __stdcall with the CRT causes problems
+        OPTION (STDCALL "Buildl libgit2 with the __stdcall convention" ON)
 
- # Platform specific compilation flags
- IF (MSVC)
--       SET(CMAKE_C_FLAGS "/W4 /WX /nologo /Zi")
-+       SET(CMAKE_C_FLAGS "/W4 /WX- /nologo /Zi")
-        # TODO: bring back /RTC1 /RTCc
-        SET(CMAKE_C_FLAGS_DEBUG "/Od /DEBUG /MTd")
-        SET(CMAKE_C_FLAGS_RELEASE "/MT /O2")
+-       SET(CMAKE_C_FLAGS "/W4 /nologo /Zi ${CMAKE_C_FLAGS}")
++       SET(CMAKE_C_FLAGS "/W4 /wd4244 /wd4267 /nologo /Zi ${CMAKE_C_FLAGS}")
+        IF (STDCALL)
+          SET(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} /Gz")
+        ENDIF ()
 ```
 
 ## Step 4: Generate the Visual Studio Project
