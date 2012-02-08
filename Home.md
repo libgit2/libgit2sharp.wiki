@@ -30,12 +30,12 @@ $ git config --global core.autocrlf true
 ```
 $ git config --global core.autocrlf input
 ```
-1. Fork the project on github and create a topic branch that is named after the feature you are implementing or the bug you are fixing.
+1. Fork the project on github and create a topic branch that is named after the feature you are implementing or the bug you are fixing. As the development is being done in the `vNext` branch, make sure to create your topic branch from the tip of it.
 1. Write tests, following the code style of the existing tests.
 1. Implement your feature or fix your bug. Please following existing coding styles and do not introduce new ones.
 1. Make atomic, focused commits with good commit messages. 
 1. Make sure that feature commits are easy to review by separating code beautification proposals in dedicated commits (eg. [code beautification commit](https://github.com/libgit2/libgit2sharp/commit/84e9e659facd1eee70948df097a4c38318e5363e)).
-1. Send a Pull Request.
+1. Send a Pull Request targeting the `vNext` branch.
 
 ## High Level Design Goals for the API
 A lot of thought has gone into the current API design, please help keep things consistent. The following is a list of general guidelines for implementing new features in the API.
