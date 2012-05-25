@@ -104,7 +104,7 @@ index e38804e..060bd99 100644
 ```
 
 ## Step 7: Run LibGit2Sharp.Test
-Results total 220, errors 0, failures 0, ignored 8, 
+415 passed, 0 failed, 1 skipped
 
 
 
