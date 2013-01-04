@@ -35,6 +35,7 @@ $ git config --global core.autocrlf input
 1. Implement your feature or fix your bug. Please following existing coding styles and do not introduce new ones.
 1. Make atomic, focused commits with good commit messages. 
 1. Make sure that feature commits are easy to review by separating code beautification proposals in dedicated commits (eg. [code beautification commit](https://github.com/libgit2/libgit2sharp/commit/84e9e659facd1eee70948df097a4c38318e5363e)).
+1. If you are using code from elsewhere (such as other open source projects, Stack Overflow posts, blog posts etc) then please make sure you give proper credit and a link to the source in your code comments. If you can then flag this fact in the pull request, we can double check we're doing everything to be compliant with how that person licensed their original code and their license is compatible with our very permissive MIT based open source license.
 1. Send a Pull Request targeting the `vNext` branch.
 
 ## High Level Design Goals for the API
