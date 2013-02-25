@@ -132,7 +132,7 @@ The following description divides the low-level commands into commands that mani
  - **[[git-ls-files]]** _(Show information about files in the index and the working tree.)_
  - **git-ls-remote** _(List references in a remote repository.)_
  - **[[git-ls-tree]]** _(List the contents of a tree object.)_
- - **git-merge-base** _(Find as good common ancestors as possible for a merge.)_
+ - **[[git-merge-base]]** _(Find as good common ancestors as possible for a merge.)_
  - **git-name-rev** _(Find symbolic names for given revs.)_
  - **git-pack-redundant** _(Find redundant pack files.)_
  - **git-rev-list** _(Lists commit objects in reverse chronological order.)_
