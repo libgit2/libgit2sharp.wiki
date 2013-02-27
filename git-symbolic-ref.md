@@ -34,7 +34,7 @@ $ git symbolic-ref HEAD
 ```csharp
 using (var repo = new Repository("path/to/your/repo"))
 {
-    Console.WriteLine(repo.Head.TargetIdentifier));
+    Console.WriteLine(repo.Head.CanonicalName));
 }
 ```
 ###  Reading any symbolic reference
