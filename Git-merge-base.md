@@ -11,9 +11,12 @@ public string GetMergeBase(string a, string b)
 {
     using (var repo = new Repository("path/to/your/repo"))
     {
-        var aCommit = Repository.Commits.First(c => c.Sha == a);
-        var bCommit = Repository.Commits.First(c => c.Sha == b);
-        return repo .Commits.FindCommonAncestor(aCommit, bCommit).Sha;
+        var aCommit = Repository.Lookup<Commit>(a);
+        var bCommit = Repository.Lookup<Commit>(b);
+        if (aCommit == null || bCommit == null)
+            return null;
+        var baseCommit = Repository.Commits.FindCommonAncestor(aCommit, bCommit);
+        return baseCommit != null ? baseCommit.Sha : null;
     }
 }
 ```
