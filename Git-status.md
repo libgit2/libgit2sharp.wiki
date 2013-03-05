@@ -1,6 +1,6 @@
 # git-status
 
-## Listing all tags
+## Get repository status
 #### Git
 ```
 $ git status
