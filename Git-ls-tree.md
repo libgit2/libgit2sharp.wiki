@@ -1,4 +1,4 @@
-# git-merge-base
+# git-ls-tree
 
 ## Get tree items
 #### Git
