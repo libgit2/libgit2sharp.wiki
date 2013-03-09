@@ -11,7 +11,7 @@ using (var repo = new Repository("path/to/your/repo"))
 {
     foreach (var item in repo.Index.RetrieveStatus())
     {
-        Console.WriteLine(t.FilePath);
+        Console.WriteLine(item.FilePath);
     }
 }
 ```
