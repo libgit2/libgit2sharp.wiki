@@ -16,6 +16,37 @@ using (var repo = new Repository("path/to/your/repo"))
     }
 }
 ```
+### Displaying local branches that contains specified commit
+#### Git
+```
+$ git branch --contains <commit>
+```
+#### LibGit2Sharp
+```csharp
+using (var repo = new Repository("path/to/your/repo"))
+{
+    const string commitSha = "5b5b025afb0b4c913b4c338a42934a3863bf3644";
+    foreach(Branch b in ListBranchesContaininingCommit(repo, commitSha))
+    {
+        Console.WriteLine(b.Name);
+    }
+}
+
+private IEnumerable<Branch> ListBranchesContaininingCommit(Repository repo, string commitSha)
+{
+    foreach (var branch in repo.Branches)
+    {
+        var commits = repo.Commits.QueryBy(new Filter { Since = branch }).Where(c => c.Sha == commitSha);
+
+        if (commits.Count() == 0)
+        {
+            continue;
+        }
+
+        yield return branch;
+    }
+}
+```
 
 ## Creating a branch
 To be done
