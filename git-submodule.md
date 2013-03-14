@@ -1,7 +1,7 @@
 # git-submodule
 
-## Get submodule head commit
-### 
+## Get submodule commit
+### Get submodule head commit
 #### Git
 ```
 $ git submodule status <local path>
@@ -15,9 +15,7 @@ using (var repo = new Repository("path/to/your/repo"))
 }
 ```
 
-
-## Get submodule index commit
-### 
+### Get submodule index commit
 #### Git
 ```
 $ git submodule status --cached <local path>
