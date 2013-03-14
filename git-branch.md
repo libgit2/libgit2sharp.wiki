@@ -34,6 +34,23 @@ using (var repo = new Repository("path/to/your/repo"))
 
 private IEnumerable<Branch> ListBranchesContaininingCommit(Repository repo, string commitSha)
 {
+    bool directBranchHasBeenFound = false;
+    foreach (var branch in repo.Branches)
+    {
+        if (branch.Tip.Sha != commitSha)
+        {
+            continue;
+        }
+
+        directBranchHasBeenFound = true;
+        yield return branch;
+    }
+
+    if (directBranchHasBeenFound)
+    {
+        yield break;
+    }
+
     foreach (var branch in repo.Branches)
     {
         var commits = repo.Commits.QueryBy(new Filter { Since = branch }).Where(c => c.Sha == commitSha);
