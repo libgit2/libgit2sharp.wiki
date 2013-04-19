@@ -3,10 +3,11 @@ Welcome to the LibGit2Sharp project wiki!
 If you are interested in contributing to the development of this project we would love to have your help. Please take a moment to read through the contributing guide below. 
 
 ## General Support and Questions
- - If you've found a bug, want a new feature, please use the [issue tracker][issue].
- - You're got a usage or programming related questions, please direct it to [StackOverflow](http://stackoverflow.com/questions/tagged/libgit2sharp)
+ - If you've found a bug, want a new feature, please use the [issue tracker][issue]
+ - You've got a usage or programming related questions, please direct it to [StackOverflow][stackoverflow]
 
 [issue]: https://github.com/libgit2/libgit2sharp/issues/new
+[stackoverflow]: http://stackoverflow.com/questions/tagged/libgit2sharp
 
 ## Documentation
 Let's put it simply: we currently lack proper documentation. 
