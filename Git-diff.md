@@ -1,6 +1,6 @@
 # git-diff
 
-## Compare with index or with working directory
+## Compare with working directory or index
 ### Return changes in working directory
 #### Git
 ```
