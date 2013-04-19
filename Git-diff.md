@@ -10,8 +10,7 @@ $ git diff
 ```csharp
 using (var repo = new Repository("path/to/your/repo"))
 {
-    foreach (TreeEntryChanges c in repo.Diff.Compare(repo.Head.Tip.Tree,
-                                                  DiffTargets.WorkingDirectory);)
+    foreach (TreeEntryChanges c in repo.Diff.Compare())
     {
         Console.WriteLine(c));
     }
@@ -28,7 +27,7 @@ $ git diff --cached
 using (var repo = new Repository("path/to/your/repo"))
 {
     foreach (TreeEntryChanges c in repo.Diff.Compare(repo.Head.Tip.Tree,
-                                                  DiffTargets.Index);)
+                                                  DiffTargets.Index))
     {
         Console.WriteLine(c));
     }
@@ -45,7 +44,7 @@ $ git diff HEAD
 using (var repo = new Repository("path/to/your/repo"))
 {
     foreach (TreeEntryChanges c in repo.Diff.Compare(repo.Head.Tip.Tree,
-                                                  DiffTargets.Index | DiffTargets.WorkingDirectory);)
+                                                  DiffTargets.Index | DiffTargets.WorkingDirectory))
     {
         Console.WriteLine(c));
     }
