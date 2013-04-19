@@ -45,7 +45,7 @@ $ git diff HEAD
 using (var repo = new Repository("path/to/your/repo"))
 {
     foreach (TreeEntryChanges c in repo.Diff.Compare(repo.Head.Tip.Tree,
-                                                  DiffTargets.WorkingDirectory);)
+                                                  DiffTargets.Index | DiffTargets.WorkingDirectory);)
     {
         Console.WriteLine(c));
     }
