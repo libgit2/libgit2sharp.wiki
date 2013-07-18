@@ -21,36 +21,37 @@ Create a new branch with `upstream/vNext` as a starting point. Give it a meaning
 
 *Can be done with GitExtensions*
 
-- Go in the main LibGit2Sharp folder.
-- Go in the libgit2 submodule folder: `> cd libgit2`
-- Fetch last changes committed to libgit2: `> git fetch`
-- Checkout the revision you are interested in (usually the latest one): `> git checkout 99a9c86`
-- Copy the full sha of the new revision in a safe place (here: `99a9c86cb654eb37bc77b31b76619e843d89de09`)
-- Go back to the main LibGit2Sharp folder
+- Open up Powershell, and cd to your libgit2sharp directory.
+- Go in the libgit2 submodule folder:  
+`> cd libgit2`
+- Fetch last changes committed to libgit2:  
+`> git fetch`
+- Checkout the revision you are interested in (usually the latest one):  
+`> git checkout 99a9c86`
+- Go back to the main LibGit2Sharp folder:  
+`> cd ..`
 
-## Step 3: Update libgit2_hash.txt file
-
-Using the text editor of your choice, update the `LibGit2Sharp/libgit2_hash.txt` file with the libgit2 sha you copied from Step 2.
-
-## Step 4: Build libgit2
+## Step 3: Build libgit2
 
 - Open a PowerShell prompt. 
 
     It has been reported that depending on your configuration, you may have to open it with the `Run as administrator` command so that the VC++ compiler is correctly recognized. This can usually be fixed by reinstalling the Windows SDK.
-- Navigate to the main LibGit2Sharp folder, and run the `UpdateLibGit2ToSha.ps1` script.
+- Navigate to the main LibGit2Sharp folder, and run the script:  
+  `.\UpdateLibGit2ToSha.ps1 99a9c86` (or the sha you found above)
 
-    By default, the script will try to build libgit2 using the Visual Studio 2010 VC++ compiler. If you only have the Visual Studio 2012 VC++ compiler available, use the following syntax: `> .\UpdateLibGit2ToSha.ps1 -vs 11`
+  By default, the script will try to build libgit2 using the Visual Studio 2010 VC++ compiler. If you only have the Visual Studio 2012 VC++ compiler available, use the following syntax:  
+  `> .\UpdateLibGit2ToSha.ps1 -vs 11 99a9c86`
 
-## Step 5: Fix the bindings
+## Step 4: Fix the bindings
 
-Open Visual Studio, and make sure all the projects are building with no errors and that all tests are passing.
+Open libgit2sharp.sln in Visual Studio, and make sure all the projects are building with no errors and that all tests are passing.
 
 Fixes to apply usually include:
-- Updating the bindings (functions signatures modificaitons, enums new/modified values ...)
+- Updating the bindings (functions signatures modifications, enums new/modified values ...)
 - Fixing the LibGit2Sharp code to work with the new version of libgit2
 - Fixing the the actual unit tests if they were leveraging a libgit2 functionality in an unexpected way
 
-## Step 6: Commit time baby!
+## Step 5: Commit time baby!
 
 *Can be done with GitExtensions*
 
@@ -76,9 +77,8 @@ The list of files present in your commit should at least include:
 - Added: Lib/NativeBinaries/x86/git2-99a9c86.dll
 - Added: Lib/NativeBinaries/x86/git2-99a9c86.pdb
 
-## Step 7: Create the Pull Request
+## Step 6: Create the Pull Request
 
 *Can be done with GitExtensions*
 
 Push, and create the pull request!
-
