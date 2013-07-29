@@ -1,3 +1,5 @@
+The following examples assume you already have a repository in place to work with. If not, see [[git-init]].
+
 ## Committing to a non-bare repository
 
 If you want to commit to a repository that is checked out to the file system, you can update the file on the file system and use the repository's `Commit` method.
