@@ -1,6 +1,6 @@
 The following examples assume you already have a repository in place to work with. If not, see [[git-init]].
 
-## Committing to a non-bare repository
+## Make a commit to a non-bare repository
 
 If you want to commit to a repository that is checked out to the file system, you can update the file on the file system and use the repository's `Commit` method.
 
@@ -23,9 +23,7 @@ using (var repo = new Repository("path/to/your/repo"))
 }
 ```
 
-## Commit to a bare repository
-
-The following example assumes that there is a master branch and `repo.Branches["master"].Tip` isn't `null`.
+## Make a commit to a bare repository
 
 ```c#
 using (Repository repo = new Repository("path-to-bare-repo"))
@@ -52,7 +50,7 @@ using (Repository repo = new Repository("path-to-bare-repo"))
         author,
         committer,
         tree,
-        new[] { repo.Branches["master"].Tip });
+        repo.Commits);
 
     // Update the HEAD reference to point to the latest commit
     repo.Refs.UpdateTarget(repo.Refs.Head, commit.Id);
