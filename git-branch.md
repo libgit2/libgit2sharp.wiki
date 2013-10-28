@@ -47,7 +47,12 @@ private IEnumerable<Branch> ListBranchesContaininingCommit(Repository repo, stri
 ```
 
 ## Creating a branch
-To be done
+```csharp
+using (var repo = new Repository("path/to/your/repo"))
+{
+    repo.CreateBranch("develop");
+}
+```
 ## Renaming/moving a branch
 ### The new branch doesn't conflict
 To be done
