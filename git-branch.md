@@ -26,13 +26,13 @@ $ git branch --contains <commit>
 using (var repo = new Repository("path/to/your/repo"))
 {
     const string commitSha = "5b5b025afb0b4c913b4c338a42934a3863bf3644";
-    foreach(Branch b in ListBranchesContaininingCommit(repo, commitSha))
+    foreach(Branch b in ListBranchesContainingCommit(repo, commitSha))
     {
         Console.WriteLine(b.Name);
     }
 }
 
-private IEnumerable<Branch> ListBranchesContaininingCommit(Repository repo, string commitSha)
+private IEnumerable<Branch> ListBranchesContainingCommit(Repository repo, string commitSha)
 {
     foreach (var branch in repo.Branches)
     {
@@ -46,19 +46,41 @@ private IEnumerable<Branch> ListBranchesContaininingCommit(Repository repo, stri
 }
 ```
 
-## Creating a branch
+## Creating a branch pointing at the current HEAD
+#### Git
+```
+$ git branch develop
+```
+#### LibGit2Sharp
 ```csharp
 using (var repo = new Repository("path/to/your/repo"))
 {
     repo.CreateBranch("develop");
 }
 ```
+
+## Creating a branch pointing at a specific revision
+#### Git
+```
+$ git branch other HEAD~1
+```
+#### LibGit2Sharp
+```csharp
+using (var repo = new Repository("path/to/your/repo"))
+{
+    repo.CreateBranch("other", "HEAD~1");
+}
+```
+
 ## Renaming/moving a branch
 ### The new branch doesn't conflict
 To be done
+
 ### Overwriting an existing branch
 To be done
+
 ## Resetting a branch to another startpoint
 To be done
+
 ## Deleting a branch irrespective of its merged status
 To be done
