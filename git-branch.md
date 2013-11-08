@@ -55,7 +55,7 @@ $ git branch develop
 ```csharp
 using (var repo = new Repository("path/to/your/repo"))
 {
-    repo.CreateBranch("develop");
+    repo.CreateBranch("develop");   // Or repo.Branches.Add("develop", "HEAD");
 }
 ```
 
@@ -68,7 +68,7 @@ $ git branch other HEAD~1
 ```csharp
 using (var repo = new Repository("path/to/your/repo"))
 {
-    repo.CreateBranch("other", "HEAD~1");
+    repo.CreateBranch("other", "HEAD~1");   // Or repo.Branches.Add("other", "HEAD~1");
 }
 ```
 
