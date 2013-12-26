@@ -107,7 +107,7 @@ The following description divides the low-level commands into commands that mani
 ### Manipulation commands
  - **git-apply** _(Apply a patch to files and/or to the index.)_
  - **git-checkout-index** _(Copy files from the index to the working tree.)_
- - **git-commit-tree** _(Create a new commit object.)_
+ - **[[git-commit-tree]]** _(Create a new commit object.)_
  - **git-hash-object** _(Compute object ID and optionally creates a blob from a file.)_
  - **git-index-pack** _(Build pack index file for an existing packed archive.)_
  - **git-merge-file** _(Run a three-way file merge.)_
