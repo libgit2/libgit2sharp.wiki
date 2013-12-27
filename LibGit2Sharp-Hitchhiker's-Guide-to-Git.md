@@ -119,7 +119,7 @@ The following description divides the low-level commands into commands that mani
  - **git-read-tree** _(Reads tree information into the index.)_
  - **[[git-symbolic-ref]]** _(Read and modify symbolic refs.)_
  - **git-unpack-objects** _(Unpack objects from a packed archive.)_
- - **git-update-index** _(Register file contents in the working tree to the index.)_
+ - **[[git-update-index]]** _(Register file contents in the working tree to the index.)_
  - **git-update-ref** _(Update the object name stored in a ref safely.)_
  - **git-write-tree** _(Create a tree object from the current index.)_
 
