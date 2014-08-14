@@ -12,7 +12,7 @@ using (var repo = new Repository("path/to/your/repo"))
 {
     foreach (TreeEntryChanges c in repo.Diff.Compare<TreeChanges>())
     {
-        Console.WriteLine(c));
+        Console.WriteLine(c);
     }
 }
 ```
@@ -29,7 +29,7 @@ using (var repo = new Repository("path/to/your/repo"))
     foreach (TreeEntryChanges c in repo.Diff.Compare<TreeChanges>(repo.Head.Tip.Tree,
                                                   DiffTargets.Index))
     {
-        Console.WriteLine(c));
+        Console.WriteLine(c);
     }
 }
 ```
@@ -46,7 +46,7 @@ using (var repo = new Repository("path/to/your/repo"))
     foreach (TreeEntryChanges c in repo.Diff.Compare<TreeChanges>(repo.Head.Tip.Tree,
                                                   DiffTargets.Index | DiffTargets.WorkingDirectory))
     {
-        Console.WriteLine(c));
+        Console.WriteLine(c);
     }
 }
 ```
