@@ -69,6 +69,7 @@ The list of files present in your commit should at least include:
 - Deleted: Lib/NativeBinaries/amd64/git2-bd67979.pdb
 - Deleted: Lib/NativeBinaries/x86/git2-bd67979.dll
 - Deleted: Lib/NativeBinaries/x86/git2-bd67979.pdb
+- Modified: nuget.package/build/LibGit2Sharp.props
 - Modified: LibGit2Sharp/Core/NativeDllName.cs
 - Modified: LibGit2Sharp/libgit2_hash.txt
 - Modified: libgit2
