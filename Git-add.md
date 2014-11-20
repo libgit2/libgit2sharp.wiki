@@ -8,6 +8,6 @@ If you want to stage (add) a file in a repository that is checked out to the fil
 using (var repo = new Repository("path/to/your/repo"))
 {
     // Stage the file
-    repo.Index.Stage("file/with/changes.txt");
+    repo.Stage("file/with/changes.txt");
 }
 ```
