@@ -23,7 +23,7 @@ _Note:_ The list of the git commands and their descriptions has been scraped fro
  - **[[git-commit]]** _(Record changes to the repository.)_
  - **git-describe** _(Show the most recent tag that is reachable from a commit.)_
  - **[[git-diff]]** _(Show changes between commits, commit and working tree, etc.)_
- - **git-fetch** _(Download objects and refs from another repository.)_
+ - **[[git-fetch]]** _(Download objects and refs from another repository.)_
  - **git-format-patch** _(Prepare patches for e-mail submission.)_
  - **git-gc** _(Cleanup unnecessary files and optimize the local repository.)_
  - **git-grep** _(Print lines matching a pattern.)_
