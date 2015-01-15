@@ -7,5 +7,5 @@ $ git clone https://github.com/libgit2/libgit2sharp.git
 ```
 #### LibGit2Sharp
 ```csharp
-Repository.Clone("https://github.com/libgit2/libgit2sharp.git", "path/to/your/repo");
+Repository.Clone("https://github.com/libgit2/libgit2sharp.git", "path/to/repo");
 ```
