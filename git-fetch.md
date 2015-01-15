@@ -26,7 +26,13 @@ using (var repo = new Repository("path/to/your/repo"))
     foreach(Remote remote in repo.Network.Remotes)
     {
         FetchOptions options = new FetchOptions();
-        options.CredentialsProvider = new CredentialsHandler((url, usernameFromUrl, types) => new UsernamePasswordCredentials() { Username = USERNAME, Password = PASSWORD });
+        options.CredentialsProvider = new CredentialsHandler(
+            (url, usernameFromUrl, types) => 
+                new UsernamePasswordCredentials() 
+                {
+                    Username = USERNAME,
+                    Password = PASSWORD
+                });
         repo.Network.Fetch(remote, options);
     }
 }
