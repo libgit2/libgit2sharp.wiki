@@ -14,10 +14,10 @@ using (var repo = new Repository("path/to/your/repo"))
 }
 ```
 
-### Fetch using authentication
+### Fetch all remotes, using authentication
 ####Git
 ````
-$ git fetch
+$ git fetch --all
 ```
 #### LibGit2Sharp
 ```csharp
