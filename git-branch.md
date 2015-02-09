@@ -36,7 +36,7 @@ private IEnumerable<Branch> ListBranchesContainingCommit(Repository repo, string
 {
     foreach (var branch in repo.Branches)
     {
-        var commits = repo.Commits.QueryBy(new Filter { Since = branch }).Where(c => c.Sha == commitSha);
+        var commits = repo.Commits.QueryBy(new CommitFilter { Since = branch }).Where(c => c.Sha == commitSha);
 
         if (!commits.Any())
             continue;
