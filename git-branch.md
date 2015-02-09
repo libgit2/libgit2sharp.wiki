@@ -34,15 +34,13 @@ using (var repo = new Repository("path/to/your/repo"))
 
 private IEnumerable<Branch> ListBranchesContainingCommit(Repository repo, string commitSha)
 {
-    foreach (var branch in repo.Branches)
-    {
-        var commits = repo.Commits.QueryBy(new CommitFilter { Since = branch }).Where(c => c.Sha == commitSha);
+    var localHeads = repo.Refs.Where(r => r.IsLocalBranch());
 
-        if (!commits.Any())
-            continue;
+    var commit = repo.Lookup<Commit>(commitSha);
+    var localHeadsContainingTheCommit = repo.Refs.ReachableFrom(localHeads, new[] { commit });
 
-        yield return branch;
-    }
+    return localHeadsContainingTheCommit
+        .Select(branchRef => repo.Branches[branchRef.CanonicalName]);
 }
 ```
 
