@@ -9,7 +9,7 @@ $ git status
 ```csharp
 using (var repo = new Repository("path/to/your/repo"))
 {
-    foreach (var item in repo.Index.RetrieveStatus())
+    foreach (var item in repo.RetrieveStatus())
     {
         Console.WriteLine(item.FilePath);
     }
