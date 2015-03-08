@@ -82,3 +82,12 @@ To be done
 
 ## Deleting a branch irrespective of its merged status
 To be done
+
+## Deleting a local branch
+
+```csharp
+using (var repo = new Repository("path/to/your/repo"))
+{
+    repo.Branches.Remove("BranchToDelete");
+}
+```
