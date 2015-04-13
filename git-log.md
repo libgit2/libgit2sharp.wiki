@@ -56,7 +56,7 @@ $ git log master..development
 ```csharp
 using (var repo = new Repository("path/to/your/repo"))
 {
-    var filter = new Filter { Since = repo.Branches["master"], Until = repo.Branches["development"] };
+    var filter = new CommitFilter { Since = repo.Branches["master"], Until = repo.Branches["development"] };
 
     foreach (Commit c in repo.Commits.QueryBy(filter))
     {
