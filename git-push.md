@@ -1,9 +1,9 @@
-# git-pull
+# git-push
 
-### Pulls updates from a remote using Authentication
+### Pushes updates from a remote using Authentication
 ####Git
 ````
-$ git pull
+$ git push
 ```
 #### LibGit2Sharp
 ```csharp
