@@ -34,7 +34,7 @@ _Note:_ The list of the git commands and their descriptions has been scraped fro
  - **[[git-mv]]** _(Move or rename a file, a directory, or a symlink.)_
  - **git-notes** _(Add or inspect object notes.)_
  - **git-pull** _(Fetch from and merge with another repository or a local branch.)_
- - **git-push** _(Update remote refs along with associated objects.)_
+ - **[[git-push]]** _(Update remote refs along with associated objects.)_
  - **git-rebase** _(Forward-port local commits to the updated upstream head.)_
  - **git-reset** _(Reset current HEAD to the specified state.)_
  - **git-revert** _(Revert some existing commits.)_
