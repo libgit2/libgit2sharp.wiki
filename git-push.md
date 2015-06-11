@@ -20,3 +20,14 @@ using (var repo = new Repository("path/to/your/repo"))
     repo.Network.Push(repo.Branches[BRANCHNAME], options)
 }
 ```
+Another variant, using Remote to push to the origin:
+```csharp
+using (var repo = new Repository("path/to/your/repo"))
+{
+	Remote remote = repo.Network.Remotes["origin"];
+	var options = new PushOptions();
+	options.CredentialsProvider = (_url, _user, _cred) => 
+		new UsernamePasswordCredentials { Username = "USERNAME", Password = "PASSWORD" };
+	repo.Network.Push(remote, @"refs/heads/master", options);
+}
+```
