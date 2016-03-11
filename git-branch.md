@@ -12,7 +12,7 @@ using (var repo = new Repository("path/to/your/repo"))
 {
     foreach(Branch b in repo.Branches.Where(b => !b.IsRemote))
     {
-        Console.WriteLine(string.Format("{0}{1}", b.IsCurrentRepositoryHead ? "*" : " ", b.Name));
+        Console.WriteLine(string.Format("{0}{1}", b.IsCurrentRepositoryHead ? "*" : " ", b.FriendlyName));
     }
 }
 ```
