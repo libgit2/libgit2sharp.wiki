@@ -36,7 +36,7 @@ _Note:_ The list of the git commands and their descriptions has been scraped fro
  - **[[git-pull]]** _(Fetch from and merge with another repository or a local branch.)_
  - **[[git-push]]** _(Update remote refs along with associated objects.)_
  - **git-rebase** _(Forward-port local commits to the updated upstream head.)_
- - **git-reset** _(Reset current HEAD to the specified state.)_
+ - **[[git-reset]]** _(Reset current HEAD to the specified state.)_
  - **git-revert** _(Revert some existing commits.)_
  - **[[git-rm]]** _(Remove files from the working tree and from the index.)_
  - **git-shortlog** _(Summarize git log output.)_
