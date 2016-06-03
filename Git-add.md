@@ -11,3 +11,16 @@ using (var repo = new Repository("path/to/your/repo"))
     repo.Index.Add("file/with/changes.txt");
 }
 ```
+
+## Stage all working directory changes
+### Git
+````
+$ git add --all .
+````
+#### LibGit2Sharp
+```c#
+using (var repo = new Repository("path/to/your/repo"))
+{
+    Commands.Stage(repo, "*");
+}
+```
