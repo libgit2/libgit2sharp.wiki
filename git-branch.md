@@ -91,3 +91,19 @@ using (var repo = new Repository("path/to/your/repo"))
     repo.Branches.Remove("BranchToDelete");
 }
 ```
+
+## Edit branch description
+#### Git
+```
+$ git branch --edit-description
+```
+#### LibGit2Sharp
+```csharp
+var description = "branch description"
+using (var repo = new Repository("path/to/your/repo"))
+{
+    var key = string.Format("branch.{0}.description", branch);
+    repo.Config.Set(key, description.Replace(Environment.NewLine, string.Empty)); // set description
+    repo.Config.Unset(key); // remove description
+}
+```
