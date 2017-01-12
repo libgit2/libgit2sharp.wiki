@@ -18,6 +18,6 @@ using (var repo = new Repository("path/to/your/repo"))
                 Username = USERNAME,
                 Password = PASSWORD
             });
-    repo.Network.Pull(new LibGit2Sharp.Signature(USERNAME, EMAIL, new DateTimeOffset(DateTime.Now)), options)
+    repo.Network.Pull(new LibGit2Sharp.Signature(USERNAME, EMAIL, new DateTimeOffset(DateTime.Now)), options);
 }
 ```
