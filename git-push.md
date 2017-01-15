@@ -17,7 +17,7 @@ using (var repo = new Repository("path/to/your/repo"))
                 Username = USERNAME,
                 Password = PASSWORD
             });
-    repo.Network.Push(repo.Branches[BRANCHNAME], options)
+    repo.Network.Push(repo.Branches[BRANCHNAME], options);
 }
 ```
 Another variant, using Remote to push to the origin:
