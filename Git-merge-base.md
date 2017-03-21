@@ -11,11 +11,11 @@ public string GetMergeBase(string a, string b)
 {
     using (var repo = new Repository("path/to/your/repo"))
     {
-        var aCommit = Repository.Lookup<Commit>(a);
-        var bCommit = Repository.Lookup<Commit>(b);
+        var aCommit = repo.Lookup<Commit>(a);
+        var bCommit = repo.Lookup<Commit>(b);
         if (aCommit == null || bCommit == null)
             return null;
-        var baseCommit = Repository.Commits.FindMergeBase(aCommit, bCommit);
+        var baseCommit = repo.Commits.FindMergeBase(aCommit, bCommit);
         return baseCommit != null ? baseCommit.Sha : null;
     }
 }
