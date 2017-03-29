@@ -1,10 +1,11 @@
 # git-push
 
 ### Pushes updates from a remote using Authentication
-####Git
-````
+#### Git
+```
 $ git push
 ```
+
 #### LibGit2Sharp
 ```csharp
 using (var repo = new Repository("path/to/your/repo"))
