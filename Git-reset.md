@@ -1,8 +1,7 @@
 # git-reset
-
 ### Undo a dirtied index
-####Git
-````
+#### Git
+```
 $ git reset
 ```
 #### LibGit2Sharp
