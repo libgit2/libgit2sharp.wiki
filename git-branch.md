@@ -34,7 +34,7 @@ using (var repo = new Repository("path/to/your/repo"))
 
 private IEnumerable<Branch> ListBranchesContainingCommit(Repository repo, string commitSha)
 {
-    var localHeads = repo.Refs.Where(r => r.IsLocalBranch());
+    var localHeads = repo.Refs.Where(r => r.IsLocalBranch);
 
     var commit = repo.Lookup<Commit>(commitSha);
     var localHeadsContainingTheCommit = repo.Refs.ReachableFrom(localHeads, new[] { commit });
