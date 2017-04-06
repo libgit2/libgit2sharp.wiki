@@ -1,7 +1,7 @@
 # Checkout a branch or paths to the working tree
 ## Checkout to existing branch by name
 ### Git
-`git checkout <branch>`
+`$ git checkout <branch>`
 
 ### libgit2sharp
 ```c#
