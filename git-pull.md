@@ -1,8 +1,8 @@
 # git-pull
 
 ### Pulls updates from a remote using Authentication
-####Git
-````
+#### Git
+```
 $ git pull
 ```
 #### LibGit2Sharp
