@@ -64,3 +64,23 @@ using (var repo = new Repository("path/to/your/repo"))
     }
 }
 ```
+## Show only commits between two tags
+#### Git
+```
+$ git log tag1 tag2
+```
+#### LibGit2Sharp
+```csharp
+using (var repo = new Repository(@"path/to/your/repo"))
+{
+    Tag tagTo = repo.Tags["tag2"];
+    Tag tagFrom = repo.Tags["tag1"];
+
+    var filter = new CommitFilter();
+
+    filter.IncludeReachableFrom = tagTo.Target.Sha;
+    filter.ExcludeReachableFrom = tagFrom.Target.Sha;
+
+    var commits = repo.Commits.QueryBy(filter).ToList();
+}
+```
