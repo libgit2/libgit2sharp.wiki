@@ -84,3 +84,22 @@ using (var repo = new Repository(@"path/to/your/repo"))
     var commits = repo.Commits.QueryBy(filter).ToList();
 }
 ```
+
+## Show tree changes between two commits
+#### Git
+```
+$ git log tag1 tag2 --stat
+```
+#### LibGit2Sharp
+```csharp
+using (var repo = new Repository(@"path/to/your/repo"))
+{
+    Tag tagTo = repo.Tags["tag2"];
+    Tag tagFrom = repo.Tags["tag1"];
+
+    var commitFrom = repo.Lookup<LibGit2Sharp.Commit>(tagFrom.Target.Sha);
+    var commitTo = repo.Lookup<LibGit2Sharp.Commit>(tagTo.Target.Sha);
+
+    TreeChanges treeChanges = repo.Diff.Compare<TreeChanges>(commitFrom.Tree, commitTo.Tree);
+}
+```
