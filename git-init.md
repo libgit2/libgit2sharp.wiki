@@ -8,7 +8,7 @@ Initialized empty Git repository in d:/temp/rooted/path/.git/
 ```
 #### LibGit2Sharp
 ```csharp
-string rootedPath = Repository.Init("D:\temp\rooted\path");
+string rootedPath = Repository.Init(@"D:\temp\rooted\path");
 
 Console.WriteLine(rootedPath);    // "D:\temp\rooted\path\.git\\"
 ```
@@ -20,7 +20,7 @@ Initialized empty Git repository in d:/temp/rooted/path/
 ```
 #### LibGit2Sharp
 ```csharp
-string rootedPath = Repository.Init("D:\temp\rooted\path", true);
+string rootedPath = Repository.Init(@"D:\temp\rooted\path", true);
 
 Console.WriteLine(rootedPath);    // "D:\temp\rooted\path\\"
 ```
@@ -48,7 +48,7 @@ Initialized empty Git repository in d:/temp/relative/path/
 ```
 #### LibGit2Sharp
 ```csharp
-string rootedPath = Repository.Init("relative\path", true);
+string rootedPath = Repository.Init(@"relative\path", true);
 
 Console.WriteLine(rootedPath);    // "D:\temp\relative\path\\"
 ```
