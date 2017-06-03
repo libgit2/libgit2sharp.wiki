@@ -36,7 +36,7 @@ Initialized empty Git repository in d:/temp/relative/path/.git/
 ```
 #### LibGit2Sharp
 ```csharp
-string rootedPath = Repository.Init("relative\path");
+string rootedPath = Repository.Init(@"relative\path");
 
 Console.WriteLine(rootedPath);    // "D:\temp\relative\path\.git\\"
 ```
