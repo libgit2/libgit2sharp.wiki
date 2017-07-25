@@ -53,7 +53,7 @@ using (var repo = new Repository("path/to/your/repo"))
 
 
 
-### Return patch changes in a specific file between branches in a repository
+### Return patch changes in a specific file between commits in a repository
 #### Git
 ```
 $ git diff
