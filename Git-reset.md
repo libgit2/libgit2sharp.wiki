@@ -15,9 +15,9 @@ using (var repo = new Repository("path/to/your/repo"))
 
 ### Undo the last commit
 ####Git
-````
+```
 $ git reset --soft HEAD^
-````
+```
 #### LibGit2Sharp
 ```csharp
 using (var repo = new Repository("path/to/your/repo"))
@@ -29,7 +29,7 @@ using (var repo = new Repository("path/to/your/repo"))
 
 ### Permanently undo commits not pushed to remote
 ####Git
-````
+```
 $ git reset --hard origin/master
 ```
 #### LibGit2Sharp
