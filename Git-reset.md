@@ -14,7 +14,7 @@ using (var repo = new Repository("path/to/your/repo"))
 ```
 
 ### Undo the last commit
-####Git
+#### Git
 ```
 $ git reset --soft HEAD^
 ```
@@ -28,7 +28,7 @@ using (var repo = new Repository("path/to/your/repo"))
 ```
 
 ### Permanently undo commits not pushed to remote
-####Git
+#### Git
 ```
 $ git reset --hard origin/master
 ```
