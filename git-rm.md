@@ -20,14 +20,14 @@ using (var repo = new Repository("<repoPath>"))
 
 ### Example Code:
 ```c#
-using (var repo = new Repository(repoPath))
+using (var repo = new Repository("<repoPath>"))
 {
     // Create the committer's signature and commit
     Signature author = new Signature("Author", "@Author", DateTime.Now);
     Signature committer = author;
 
     // Remove the file
-    repo.Index.Remove(fileName);
+    repo.Index.Remove("<file>");
 
     // Commit to the repository
     Commit commit = repo.Commit(message, author, committer);
