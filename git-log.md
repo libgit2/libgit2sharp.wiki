@@ -56,7 +56,10 @@ $ git log master..development
 ```csharp
 using (var repo = new Repository("path/to/your/repo"))
 {
-    var filter = new CommitFilter { Since = repo.Branches["master"], Until = repo.Branches["development"] };
+    var filter = new CommitFilter {
+        ExcludeReachableFrom = repo.Branches["master"],       // formerly "Since"
+        IncludeReachableFrom = repo.Branches["development"],  // formerly "Until"
+    };
 
     foreach (Commit c in repo.Commits.QueryBy(filter))
     {
@@ -76,10 +79,11 @@ using (var repo = new Repository(@"path/to/your/repo"))
     Tag tagTo = repo.Tags["tag2"];
     Tag tagFrom = repo.Tags["tag1"];
 
-    var filter = new CommitFilter();
-
-    filter.IncludeReachableFrom = tagTo.Target.Sha;
-    filter.ExcludeReachableFrom = tagFrom.Target.Sha;
+    var filter = new CommitFilter()
+    {
+        IncludeReachableFrom = tagTo.Target.Sha,
+        ExcludeReachableFrom = tagFrom.Target.Sha
+    };
 
     var commits = repo.Commits.QueryBy(filter).ToList();
 }
