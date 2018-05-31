@@ -12,7 +12,7 @@ using (var repo = new Repository("path/to/your/repo"))
     File.WriteAllText(Path.Combine(repo.Info.WorkingDirectory, "fileToCommit.txt"), content);
 
     // Stage the file
-    repo.Stage("fileToCommit.txt");
+    repo.Index.Add("fileToCommit.txt");
 
     // Create the committer's signature and commit
     Signature author = new Signature("James", "@jugglingnutcase", DateTime.Now);
