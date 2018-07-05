@@ -15,7 +15,7 @@ public string GetMergeBase(string a, string b)
         var bCommit = repo.Lookup<Commit>(b);
         if (aCommit == null || bCommit == null)
             return null;
-        var baseCommit = repo.Commits.FindMergeBase(aCommit, bCommit);
+        var baseCommit = repo.ObjectDatabase.FindMergeBase(aCommit, bCommit);
         return baseCommit != null ? baseCommit.Sha : null;
     }
 }
