@@ -9,6 +9,7 @@ $ git pull
 ```csharp
 using (var repo = new Repository("path/to/your/repo"))
 {
+    // Credential information to fetch
     LibGit2Sharp.PullOptions options = new LibGit2Sharp.PullOptions();
     options.FetchOptions = new FetchOptions();
     options.FetchOptions.CredentialsProvider = new CredentialsHandler(
@@ -18,6 +19,12 @@ using (var repo = new Repository("path/to/your/repo"))
                 Username = USERNAME,
                 Password = PASSWORD
             });
-    repo.Network.Pull(new LibGit2Sharp.Signature(USERNAME, EMAIL, new DateTimeOffset(DateTime.Now)), options);
+
+    // User information to create a merge commit
+    var signature = new LibGit2Sharp.Signature(
+        new Identity("MERGE_USER_NAME", "MERGE_USER_EMAIL"), DateTimeOffset.Now);
+
+    // Pull
+    Commands.Pull(repo, signature, options);
 }
 ```
