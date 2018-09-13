@@ -23,15 +23,11 @@ We rely on [Xml documentation comments][xmldoc] to describe types and methods.
 This [post][xmldocpractices] shares some nice practices about it.
 
 ## Contributing
-1. Configure your repo to convert line endings on commit so they are always LF (LineFeeds) in the repo. This requires changing the value of the `core.autocrlf` configuration entry. More information about this can been found on this [help.github](http://help.github.com/dealing-with-lineendings/) page.
- - On Windows:
-```
-$ git config --global core.autocrlf true
-```
- - On Linux:
-```
-$ git config --global core.autocrlf input
-```
+1. Configure your repo to convert line endings on commit so they are always LF (LineFeeds) in the repo. This requires changing the value of the `core.autocrlf` configuration entry. More information about this can been found on this [help.github](http://help.github.com/dealing-with-lineendings/) page.  
+   - On Windows:  
+     `$ git config --global core.autocrlf true`
+   - On Linux:  
+     `$ git config --global core.autocrlf input`
 1. Fork the project on github and create a topic branch that is named after the feature you are implementing or the bug you are fixing. As the development is being done in the `vNext` branch, make sure to create your topic branch from the tip of it.
 1. Write tests, following the code style of the existing tests.
 1. Implement your feature or fix your bug. Please following existing coding styles and do not introduce new ones.
