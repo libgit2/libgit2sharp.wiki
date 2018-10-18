@@ -9,6 +9,7 @@ using (var repo = new Repository("path/to/your/repo"))
 {
     // Stage the file
     repo.Index.Add("file/with/changes.txt");
+    repo.Index.Write();
 }
 ```
 
