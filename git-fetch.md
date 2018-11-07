@@ -11,11 +11,9 @@ $ git fetch origin
 string logMessage = "";
 using (var repo = new Repository("path/to/your/repo"))
 {
-    foreach (Remote remote in repo.Network.Remotes)
-    {
-        IEnumerable<string> refSpecs = remote.FetchRefSpecs.Select(x => x.Specification);
-        Commands.Fetch(repo, remote.Name, refSpecs, null, logMessage);
-    }
+    var remote = repo.Network.Remotes["origin"];
+    var refSpecs = remote.FetchRefSpecs.Select(x => x.Specification);
+    Commands.Fetch(repo, remote.Name, refSpecs, null, logMessage);
 }
 Console.WriteLine(logMessage);
 ```
