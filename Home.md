@@ -28,7 +28,7 @@ This [post][xmldocpractices] shares some nice practices about it.
      `$ git config --global core.autocrlf true`
    - On Linux:  
      `$ git config --global core.autocrlf input`
-1. Fork the project on github and create a topic branch that is named after the feature you are implementing or the bug you are fixing. As the development is being done in the `vNext` branch, make sure to create your topic branch from the tip of it.
+1. Fork the project on github and create a topic branch that is named after the feature you are implementing or the bug you are fixing. As the development is being done in the `master` branch, make sure to create your topic branch from the tip of it.
 1. Write tests, following the code style of the existing tests.
 1. Implement your feature or fix your bug. Please following existing coding styles and do not introduce new ones.
 1. Make atomic, focused commits with good commit messages. 
