@@ -9,7 +9,7 @@ $ git ls-tree commit
 ```csharp
 using (var repo = new Repository("path/to/your/repo"))
 {
-    var tree = Repository.Lookup<Tree>(id);
+    var tree = repo.Lookup<Tree>(id);
     foreach(var item in tree)
         Console.WriteLine(item.Name);
 }
