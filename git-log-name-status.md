@@ -1,5 +1,5 @@
 ## Getting a list of files that changed between each commit of your current branch
-* Walking the current tree: HEAD~1 vs. HEAD, HEAD~2 vs HEAD~1, and so on
+* Walking the current tree: `HEAD~1` vs. `HEAD`, `HEAD~2` vs `HEAD~1`, and so on
 
 ### Git Version:
 ```
