@@ -1,6 +1,6 @@
 # git-push
 
-### Pushes updates from a remote using Authentication
+### Pushes updates to a remote using Authentication
 #### Git
 ```
 $ git push
