@@ -7,7 +7,7 @@
 ```c#
 using (var repo = new Repository("path/to/your/repo"))
 {
-    var branch = repo .Branches[branchName];
+    var branch = repo.Branches[branchName];
 
     if (branch == null)
     {
