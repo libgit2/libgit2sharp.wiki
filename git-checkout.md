@@ -15,6 +15,6 @@ using (var repo = new Repository("path/to/your/repo"))
         return null;
     }
 
-    Branch currentBranch = Commands.Checkout(repo , branch);
+    Branch currentBranch = Commands.Checkout(repo, branch);
 }
 ```
