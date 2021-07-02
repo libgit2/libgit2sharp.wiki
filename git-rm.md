@@ -13,7 +13,7 @@ $ git rm <file>
 ```c#
 using (var repo = new Repository("<repoPath>"))
 {
-    // Removes the file
+    // Removes the file. Path must be in Posix format (using '/' as path separator)
     repo.Index.Remove("<file>");
 }
 ```
@@ -26,7 +26,7 @@ using (var repo = new Repository("<repoPath>"))
     Signature author = new Signature("Author", "@Author", DateTime.Now);
     Signature committer = author;
 
-    // Remove the file
+    // Remove the file. Path must be in Posix format (using '/' as path separator)
     repo.Index.Remove("<file>");
 
     // Commit to the repository
