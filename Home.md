@@ -14,7 +14,7 @@ Let's put it simply: we currently lack proper documentation.
 Any help on this subject would be greatly appreciated ;-)
 
 ### General usage
- - What is Git? Read the online book [Pro Git](http://progit.org/book/).
+ - What is Git? Read the online book [Pro Git](https://git-scm.com/book/en/v2).
  - The [[LibGit2Sharp Hitchhiker's Guide to Git]] should provide you with C# code snippets demonstrating the LibGit2Sharp API
  - You may find also some help in understanding how to use LibGit2Sharp by browsing the [tests](https://github.com/libgit2/libgit2sharp/tree/master/LibGit2Sharp.Tests).
 
