@@ -26,7 +26,7 @@ $ git diff --cached
 ```csharp
 using (var repo = new Repository("path/to/your/repo"))
 {
-    foreach (TreeEntryChanges c in repo.Diff.Compare<TreeChanges>(repo.Head.Tip.Tree,
+    foreach (TreeEntryChanges c in repo.Diff.Compare<TreeChanges>(repo.Head.Tip?.Tree,
                                                   DiffTargets.Index))
     {
         Console.WriteLine(c);
