@@ -5,7 +5,7 @@ The following examples assume you already have a repository in place to work wit
 If you want to stage (add) a file in a repository that is checked out to the file system, you can stage a file with changes like so:
 
 ```c#
-using (var repo = new Repository("@path/to/your/repo"))
+using (var repo = new Repository(@"path/to/your/repo"))
 {
     // Stage the file
     repo.Index.Add("file/with/changes.txt");
@@ -20,7 +20,7 @@ $ git add --all .
 ````
 #### LibGit2Sharp
 ```c#
-using (var repo = new Repository("@path/to/your/repo"))
+using (var repo = new Repository(@"path/to/your/repo"))
 {
     Commands.Stage(repo, "*");
 }
