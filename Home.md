@@ -20,7 +20,7 @@ Any help on this subject would be greatly appreciated ;-)
 
 ### API documentation
 We rely on [Xml documentation comments][xmldoc] to describe types and methods.
-This [post][xmldocpractices] shares some nice practices about it.
+This [post(broken link)][xmldocpractices] shares some nice practices about it.
 
 ## Contributing
 1. Configure your repo to convert line endings on commit so they are always LF (LineFeeds) in the repo. This requires changing the value of the `core.autocrlf` configuration entry. More information about this can been found on this [help.github](http://help.github.com/dealing-with-lineendings/) page.  
