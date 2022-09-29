@@ -47,11 +47,12 @@ using (Repository repo = new Repository("path-to-bare-repo"))
 
     // Create binary stream from the text
     Commit commit = repo.ObjectDatabase.CreateCommit(
-        "i'm a commit message :)",
         author,
         committer,
+        "i'm a commit message :)",
         tree,
-        repo.Commits);
+        repo.Commits
+        prettifyMessage: false);
 
     // Update the HEAD reference to point to the latest commit
     repo.Refs.UpdateTarget(repo.Refs.Head, commit.Id);
