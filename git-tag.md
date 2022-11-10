@@ -56,7 +56,18 @@ using (var repo = new Repository("path/to/your/repo"))
 }
 ```
 ### Annotated tag pointing at a specific target
-To be done
+#### Git
+```
+$ git tag -a a-good-tag-name 5df3e2b -m "Create a tag pointing at 5df3e2b"
+```
+#### LibGit2Sharp
+``` csharp
+using (var repo = new Repository("path/to/your/repo"))
+{
+    Signature tagger = new Signature("James", "@jugglingnutcase", DateTime.Now);
+    repo.ApplyTag("a-good-tag-name", "5df3e2b", tagger, "Create a tag pointing at 5df3e2b");
+}
+```
 ## Overwriting an existing tag
 To be done
 ## Deleting a tag
