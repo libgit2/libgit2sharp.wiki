@@ -20,7 +20,7 @@ Any help on this subject would be greatly appreciated ;-)
 
 ### API documentation
 We rely on [Xml documentation comments][xmldoc] to describe types and methods.
-This [post(broken link)][xmldocpractices] shares some nice practices about it.
+This [post][xmldocpractices] shares some nice practices about it.
 
 ## Contributing
 1. Configure your repo to convert line endings on commit so they are always LF (LineFeeds) in the repo. This requires changing the value of the `core.autocrlf` configuration entry. More information about this can been found on this [help.github](http://help.github.com/dealing-with-lineendings/) page.  
@@ -97,4 +97,4 @@ In many cases, if you are implementing brand new parts of the API it is a good i
 [safe]: https://github.com/libgit2/libgit2sharp/blob/master/LibGit2Sharp/Core/ObjectSafeWrapper.cs
 [gist]: https://gist.github.com/890753
 [xmldoc]: http://msdn.microsoft.com/en-us/library/b2s063f7.aspx
-[xmldocpractices]: http://madskristensen.net/post.aspx?id=2887fd12-bb4e-4ab8-b55c-908ab8e29bee
+[xmldocpractices]: https://www.madskristensen.net/blog/the-what-why-and-how-of-xml-code-comments/
