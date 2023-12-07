@@ -51,7 +51,7 @@ using (Repository repo = new Repository("path-to-bare-repo"))
         committer,
         "i'm a commit message :)",
         tree,
-        repo.Commits
+        repo.Commits,
         prettifyMessage: false);
 
     // Update the HEAD reference to point to the latest commit
