@@ -15,3 +15,20 @@ using (var repo = new Repository("<repoPath>"))
     Commands.Move(repo, "<file>", "<new/path>")
 }
 ````
+## Rename
+
+Rename a file.
+
+### Git
+````
+$ git mv <file> <path/to/file>/<newname>
+````
+
+#### LibGit2Sharp
+```c#
+using (var repo = new Repository("<repoPath>"))
+{
+    // Renames the file. Path must be in Posix format (using '/' as path separator)
+    Commands.Move(repo, "<file>", "<path/to/file>/<newname>")
+}
+````
