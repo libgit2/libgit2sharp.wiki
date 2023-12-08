@@ -1,7 +1,7 @@
 The following examples assume you already have a repository in place to work with. If not, see [[git-init]].
 
 ## Move
-Move a file to a new location
+Move a file to a new location.
 ### Git
 ````
 $ git mv <file> <new/path>
