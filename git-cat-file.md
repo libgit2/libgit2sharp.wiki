@@ -5,7 +5,7 @@ $git cat-file {sha}:{filename}
 
 # LibGit2Sharp
 
-```
+```csharp
 repo.Head.Tip[{FilePathToContentFrom}].Target as Blob;
 using (var content = new StreamReader(blob.GetContentStream(), Encoding.UTF8))
 {
@@ -16,7 +16,7 @@ From [StackOverFlow](http://stackoverflow.com/questions/33324037/how-to-get-the-
 
 # Complete example:
 
-```
+```csharp
 using System;
 using System.IO;
 using System.Text;
